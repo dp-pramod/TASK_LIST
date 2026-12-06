@@ -2,32 +2,42 @@
 
 ## Pramod
 
-### ✅ Completed — Last 10 Days (04-11-2026 to 13-11-2026)
+### ✅ Completed — Last 10 Days (27-11-2026 to 06-12-2026)
 
 | Completed Date | Task Description | Activity Type | Priority | Delivery Type | Status | Target Date | Remarks / Blockers |
 |----------------|------------------|---------------|----------|---------------|--------|-------------|--------------------|
-| 04-11-2026 | **MySQL — Audit Logging Configuration and Deployment**<br>Configured and deployed MySQL audit logging, and kept the configuration under observation before promoting it to production. | Infrastructure | High | Unplanned | 🟢 Completed | 04-11-2026 | Observation completed. Production rollout completed on 09-11-2026. |
-| 05-11-2026 | **Web Application — Functional Parity with Tauri**<br>Synchronized functionality and defect fixes delivered in the Tauri application that were missing from the web application. | Development | High | Unplanned | 🟢 Completed | 05-11-2026 | The web application is now aligned with the Tauri application. |
-| 05-11-2026 | **Unit Testing — Web Application Functional Parity with Tauri**<br>Validated the synchronized functionality and defect fixes on the web application. | Unit Testing | High | Unplanned | 🟢 Completed | 05-11-2026 | Unit testing completed. |
-| 05-11-2026 | **DEB (Tauri) — Code Optimization**<br>Optimized selected application logic in the Tauri application. | Development | Medium | Unplanned | 🟢 Completed | 05-11-2026 | Code optimization completed. |
-| 05-11-2026 | **Unit Testing — DEB (Tauri) Code Optimization**<br>Performed regression testing following the logic optimization. | Unit Testing | Medium | Unplanned | 🟢 Completed | 05-11-2026 | Unit testing completed. |
-| 06-11-2026 | **DPDP Certification — Evidence Submission (Part 2)**<br>Uploaded the required compliance evidence and addressed each certification requirement, including minor adjustments. | Documentation & Compliance | High | Planned | 🟢 Completed | 06-11-2026 | Prepared additional DPDPA compliance documents, uploaded the supporting evidence to SCRUT and submitted it for review. Awaiting the next set of sample artefacts from SCRUT. |
-| 09-11-2026 | **Defence Offline DGX — Direct VAAD Integration (UI and MS)**<br>Integrated Direct VAAD into both the UI and the microservices (MS) on the Defence offline DGX environment. | Development | High | Unplanned | 🟢 Completed | 09-11-2026 | Deployed to the Defence offline DGX on 09-11-2026. |
-| 09-11-2026 | **Unit Testing — Defence Offline DGX Direct VAAD Integration (UI and MS)**<br>Validated the Direct VAAD integration across the UI and microservices on the Defence offline DGX. | Unit Testing | High | Unplanned | 🟢 Completed | 09-11-2026 | Unit testing completed. |
-| 09-11-2026 | **Defence Offline DGX — Direct VAAD Deployment**<br>Deployed the Direct VAAD application to the Defence offline DGX environment. | Release & Deployment | High | Unplanned | 🟢 Completed | 09-11-2026 | Direct VAAD is live on the Defence offline DGX. |
-| 09-11-2026 | **Unit Testing — Defence Offline DGX Direct VAAD Deployment**<br>Validated the Direct VAAD deployment on the Defence offline DGX. | Unit Testing | High | Unplanned | 🟢 Completed | 09-11-2026 | Unit testing completed. |
-| 09-11-2026 | **MySQL — Audit Logging Production Rollout**<br>Applied the validated MySQL audit logging configuration and settings to the production environment. | Infrastructure | High | Unplanned | 🟢 Completed | 09-11-2026 | Audit logging is live in production, following the observation period that began on 04-11-2026. |
-| 10-11-2026 | **MySQL — Audit Logging Enhancement (Binary Log Conversion)**<br>Converted the MySQL binary logs into a readable format and shared the logs folder covering the last 30 days. | Infrastructure | High | Unplanned | 🟢 Completed | 10-11-2026 | Enhancement to the MySQL audit logging rolled out on 09-11-2026. |
-| 11-11-2026 | **Application — Defect Fixes**<br>Resolved the following defects:<br>• Multiple application instances opening simultaneously.<br>• Incorrect mouse navigation when using the Back button from the Patient ID page to the OTP page.<br>• Pinch gestures zooming the application in or out.<br>• Scrolling issue on the Admin Report page. | Defect Resolution | High | Unplanned | 🟢 Completed | 11-11-2026 | All four defects resolved. |
-| 12-11-2026 | **Speaker Volume Auto-Reduction — Root Cause Analysis**<br>Investigated the speaker volume decreasing automatically and evaluated alternative methods to resolve it. | Defect Resolution | High | Unplanned | 🟢 Completed | 12-11-2026 | Root cause identified as a low-voltage power supply. |
-| 12-11-2026 | **Assessment Page — Audio Volume Controls**<br>Added audio volume controls under the Settings icon on the Assessment page. | Development | High | Unplanned | 🟢 Completed | 12-11-2026 | Users can now adjust the audio volume during an assessment. |
-| 12-11-2026 | **Unit Testing — Assessment Page Audio Volume Controls**<br>Validated the audio volume controls under the Settings icon on the Assessment page. | Unit Testing | High | Unplanned | 🟢 Completed | 12-11-2026 | Unit testing completed. |
-| 12-11-2026 | **Direct VAAD — TTS On/Off Signal for Welcome Note**<br>Added the text-to-speech (TTS) on/off signal to Direct VAAD for the welcome note. | Development | High | Unplanned | 🟢 Completed | 12-11-2026 | TTS signal is now sent for the welcome note. |
-| 12-11-2026 | **Unit Testing — Direct VAAD TTS On/Off Signal for Welcome Note**<br>Validated the TTS on/off signal for the welcome note on Direct VAAD. | Unit Testing | High | Unplanned | 🟢 Completed | 12-11-2026 | Unit testing completed. |
-| 12-11-2026 | **O-Health Website — Coverage Section and Deployment**<br>Added a new Coverage section to the website and deployed it to the live site. | Development | High | Unplanned | 🟢 Completed | 12-11-2026 | Coverage section is live on the website. |
-| 12-11-2026 | **Unit Testing — O-Health Website Coverage Section and Deployment**<br>Validated the new Coverage section and verified the live site post-deployment. | Unit Testing | High | Unplanned | 🟢 Completed | 12-11-2026 | Unit testing completed. |
-| 12-11-2026 | **Debian Package — v5.0.5 Release and Deployment**<br>Released and deployed version 5.0.5. | Release & Deployment | High | Unplanned | 🟢 Completed | 12-11-2026 | v5.0.5 released and deployed. |
-| 12-11-2026 | **Unit Testing — Debian Package v5.0.5 Release and Deployment**<br>Validated the v5.0.5 release build post-deployment. | Unit Testing | High | Unplanned | 🟢 Completed | 12-11-2026 | Unit testing completed. |
+| 24-11-2026 – 04-12-2026 | **Direct VAAD Integration (Debian v5.0.3) — Field Testing**<br>Validated the deployed Direct VAAD application in the field. | Testing | High | Unplanned | 🟢 Completed | — | Field testing of Version 2 (Debian v5.0.3), deployed on 01-11-2026, completed. |
+| 24-11-2026 – 04-12-2026 | **Yashoda — Vitals APIs for Direct Data Push**<br>Developed vitals APIs that push patient vitals directly to Yashoda; Yashoda consumes the O-Health APIs. | Development | High | Unplanned | 🟢 Completed | — | Patient vitals are now pushed directly to Yashoda through the O-Health APIs. |
+| 24-11-2026 – 04-12-2026 | **Unit Testing — Yashoda Vitals APIs for Direct Data Push**<br>Validated the vitals push to Yashoda through the O-Health APIs. | Unit Testing | High | Unplanned | 🟢 Completed | — | Unit testing completed. |
+| 24-11-2026 – 04-12-2026 | **Yashoda — Kiosk-Based Token Redirection**<br>Implemented token redirection based on the originating kiosk across the Yashoda deployment. | Development | High | Unplanned | 🟢 Completed | — | Tokens are now redirected based on the kiosk. |
+| 24-11-2026 – 04-12-2026 | **Unit Testing — Yashoda Kiosk-Based Token Redirection**<br>Validated kiosk-based token redirection across the Yashoda kiosks. | Unit Testing | High | Unplanned | 🟢 Completed | — | Unit testing completed. |
+| 24-11-2026 – 04-12-2026 | **VAAD Kiosk — Welcome Message Enhancement**<br>Enhanced the welcome message on the VAAD kiosk. | Development | High | Unplanned | 🟢 Completed | — | Welcome message enhancement completed. |
+| 24-11-2026 – 04-12-2026 | **Unit Testing — VAAD Kiosk Welcome Message Enhancement**<br>Validated the enhanced welcome message on the VAAD kiosk. | Unit Testing | High | Unplanned | 🟢 Completed | — | Unit testing completed. |
+| 24-11-2026 – 04-12-2026 | **Audio Streaming ASR — UI and MS Changes with Tauri Integration**<br>• Implemented audio streaming automatic speech recognition (ASR) changes across the UI and microservices (MS).<br>• Conducted a trial run on the web application.<br>• Integrated the changes into the Tauri application. | Development | High | Unplanned | 🟢 Completed | — | Trial run on the web application completed; integrated into Tauri. |
+| 24-11-2026 – 04-12-2026 | **Unit Testing — Audio Streaming ASR UI and MS Changes with Tauri Integration**<br>Validated the audio streaming ASR changes across the UI, microservices and Tauri application. | Unit Testing | High | Unplanned | 🟢 Completed | — | Unit testing completed. |
+| 24-11-2026 – 04-12-2026 | **Audio Streaming ASR — Kiosk Deployment for Testing**<br>Deployed the audio streaming ASR build to the kiosk for testing. | Release & Deployment | High | Unplanned | 🟢 Completed | — | Deployed to the kiosk. Kiosk testing is tracked under Pending. |
+| 24-11-2026 – 04-12-2026 | **Unit Testing — Audio Streaming ASR Kiosk Deployment**<br>Validated the audio streaming ASR deployment on the kiosk. | Unit Testing | High | Unplanned | 🟢 Completed | — | Unit testing completed. |
+| 24-11-2026 – 04-12-2026 | **Audio Corpus — Synchronization (v28)**<br>Synchronized the latest audio corpus, version 28. | Release & Deployment | High | Unplanned | 🟢 Completed | — | Audio corpus v28 synchronized. |
+| 24-11-2026 – 04-12-2026 | **Unit Testing — Audio Corpus Synchronization (v28)**<br>Validated the synchronized v28 audio corpus. | Unit Testing | High | Unplanned | 🟢 Completed | — | Unit testing completed. |
+| 24-11-2026 – 04-12-2026 | **Radxa / RPi 5 — Debian Configuration**<br>• Resolved the duplicate on-screen keyboard issue.<br>• Configured the application desktop shortcut.<br>• Configured application autostart and launch on boot.<br>• Installed the missing required fonts. | Infrastructure | High | Unplanned | 🟢 Completed | — | Debian configuration completed on Radxa and RPi 5 devices. |
+| 24-11-2026 – 04-12-2026 | **Credentials Migration — Routine Maintenance**<br>Migrated credentials as part of regular maintenance. | Infrastructure | High | Unplanned | 🟢 Completed | — | Credentials migration completed. |
+| 24-11-2026 – 04-12-2026 | **Database — Dedicated User Creation for Access**<br>Created a dedicated database user for controlled access. | Infrastructure | High | Unplanned | 🟢 Completed | — | Dedicated database user created. |
+| 24-11-2026 – 04-12-2026 | **Radxa / RPi 5 — Vitals Audio Not Playing (Local Socket Implementation)**<br>Resolved vitals audio not playing, caused by the local socket implementation. | Defect Resolution | High | Unplanned | 🟢 Completed | — | Vitals audio playback restored. |
+| 24-11-2026 – 04-12-2026 | **Defect Investigation — Buffer Flow and Augustum Data Display**<br>• Investigated defects related to the buffer flow.<br>• Investigated data not displaying in Augustum. | Defect Resolution | High | Unplanned | 🟢 Completed | — | Investigation completed. |
+| 24-11-2026 – 04-12-2026 | **DPDP Certification — Additional Evidence Documentation**<br>Prepared DPDPA compliance documentation for additional evidence items. | Documentation & Compliance | High | Planned | 🟢 Completed | — | Additional evidence documentation completed. |
+| 24-11-2026 – 04-12-2026 | **EHR Integration — Documentation with Sample FHIR Payload**<br>Prepared and shared the EHR integration documentation, including a sample FHIR payload. | Documentation & Compliance | High | Unplanned | 🟢 Completed | — | Documentation and sample FHIR payload shared. |
+
+---
+
+### 📅 Holidays
+
+| Date | Day | Type | Remarks |
+|------|-----|------|---------|
+| 17-11-2026 | Tuesday | Holiday | — |
+| 18-11-2026 | Wednesday | Holiday | — |
+| 19-11-2026 | Thursday | Holiday | — |
+| 20-11-2026 | Friday | Holiday | — |
+| 23-11-2026 | Monday | Holiday | — |
 
 ---
 
@@ -45,9 +55,10 @@ The next items to pick up, in priority order.
 
 | Sequence | Target Date | Task Description | Activity Type | Priority | Delivery Type | Status | Remarks / Blockers |
 |----------|-------------|------------------|---------------|----------|---------------|--------|--------------------|
-| 1 | 18-11-2026 | **End-to-End Application Logging — Web and Mobile**<br>Implement end-to-end application logging across the web and mobile applications, covering user actions, system events and errors, with easy log access for debugging and traceability, including testing. | Development | Very High | — | ⚪ Yet to Start | Next item to be picked up. |
-| 2 | 05-12-2026 | **CI/CD Pipeline Implementation**<br>Implement a CI/CD pipeline so that all repositories are deployed automatically through the pipeline, without manual intervention. | Infrastructure | Very High | — | 🟠 On Hold | Approximately 15–20% complete.<br>**Remaining scope:**<br>• Synchronize code across all repositories simultaneously.<br>• Update all repositories to deploy via the pipeline without manual intervention.<br>• Streamline the deployment ticket process. |
+| 1 | — | **CI/CD Pipeline Implementation**<br>Implement a CI/CD pipeline so that all repositories are deployed automatically through the pipeline, without manual intervention. | Infrastructure | Very High | — | 🟠 On Hold | Previous target date: 05-12-2026. Approximately 15–20% complete; could not be completed by the previous target date because other development work took priority.<br>**Remaining scope:**<br>• Synchronize code across all repositories simultaneously.<br>• Update all repositories to deploy via the pipeline without manual intervention.<br>• Streamline the deployment ticket process. |
+| 2 | — | **End-to-End Application Logging — Web and Mobile**<br>Implement end-to-end application logging across the web and mobile applications, covering user actions, system events and errors, with easy log access for debugging and traceability, including testing. | Development | Very High | — | ⚪ Yet to Start | Previous target date: 18-11-2026. |
 | 3 | — | **ABDM — Milestone 2 (M2) and Milestone 3 (M3)**<br>Deliver the ABDM Milestone 2 and Milestone 3 requirements. | Development | Very High | — | ⚪ Yet to Start | **Blocker:** The current flow does not capture consultation data, so records cannot be pushed to ABDM and tagged. |
+| 4 | — | **Personal Health Record (PHR) — Standalone Application Development**<br>Develop a separate, standalone PHR application. | Development | Very High | — | ⚪ Yet to Start | — |
 
 ---
 
@@ -57,15 +68,15 @@ The next items to pick up, in priority order.
 
 | Target Date | Task Description | Activity Type | Priority | Delivery Type | Status | Remarks / Blockers |
 |-------------|------------------|---------------|----------|---------------|--------|--------------------|
-| — | **Yashoda Integration — Final Testing**<br>Conduct final testing upon completion of the integration. | Testing | High | Planned | ⏳ Pending | Dependent on integration completion by Akhil. All deliverables on our side were completed on 05-10-2026. |
-| — | **Direct VAAD Integration (Debian v5.0.3) — Field Testing**<br>Validate the deployed Direct VAAD application in the field. | Testing | High | Unplanned | ⏳ Pending | Version 2 (Debian v5.0.3) was developed, unit-tested and deployed on 01-11-2026. Awaiting field testing results. |
+| — | **Yashoda Integration — Final Testing**<br>Conduct final testing upon completion of the integration. | Testing | High | Planned | ⏳ Pending | Dependent on integration completion by Akhil. All deliverables on our side have been completed. |
+| — | **Audio Streaming ASR — Kiosk Testing**<br>Validate the audio streaming ASR build deployed on the kiosk. | Testing | High | Unplanned | ⏳ Pending | Developed, unit-tested and deployed to the kiosk between 24-11-2026 and 04-12-2026. Awaiting kiosk testing results. |
 
 #### On Hold
 
 | Target Date | Task Description | Activity Type | Priority | Delivery Type | Status | Remarks / Blockers |
 |-------------|------------------|---------------|----------|---------------|--------|--------------------|
-| — | **DPDP Certification — Gap Analysis and Audit Review Results**<br>Complete the gap analysis and address the results of the internal and external audit reviews. | Documentation & Compliance | High | Planned | 🟠 On Hold | Awaiting review from SCRUT. |
 | — | **O-Health Internal Dashboard**<br>Develop an internal dashboard to monitor system health and operational activity, including issue tracking, task assignments, priorities and status updates. | Development | High | Planned | 🟠 On Hold | Paused for higher-priority work; to resume once that work is complete. |
+| — | **DPDP Certification — Gap Analysis and Audit Review Results**<br>Complete the gap analysis and address the results of the internal and external audit reviews. | Documentation & Compliance | High | Planned | 🟠 On Hold | Awaiting review from SCRUT. |
 | — | **Codebase Containerization (Docker)**<br>Containerize all application components and dependencies to enable one-click deployment and scalability across environments. | Infrastructure | High | Planned | 🟠 On Hold | Paused for higher-priority work; to resume once that work is complete. |
 
 #### Yet to Start
@@ -81,7 +92,7 @@ The next items to pick up, in priority order.
 
 ---
 
-### 🗂️ Completed — Earlier (before 04-11-2026)
+### 🗂️ Completed — Earlier (before 27-11-2026)
 
 | Completed Date | Task Description | Activity Type | Priority | Delivery Type | Status | Target Date | Remarks / Blockers |
 |----------------|------------------|---------------|----------|---------------|--------|-------------|--------------------|
@@ -147,7 +158,7 @@ The next items to pick up, in priority order.
 | 30-10-2026 | **Kiosks — Defect Fixes**<br>Resolved the following defects:<br>• Microphone not responding to RPi signals.<br>• Device ID missing on Reset Assessment.<br>• Question audio continuing to play after an assessment reset or when the Settings menu is opened. | Defect Resolution | High | Unplanned | 🟢 Completed | 30-10-2026 | Fixes pushed to all kiosk branches. |
 | 30-10-2026 | **Tauri Kiosks — Branch Synchronization (All Five Branches)**<br>Merged the latest changes into all five kiosk branches, with each branch retaining its own assessment flow and offline configuration. | Release & Deployment | High | Unplanned | 🟢 Completed | 30-10-2026 | All five branches updated and pushed. |
 | 30-10-2026 | **Unit Testing — Tauri Kiosks Branch Synchronization**<br>Validated all five branches post-merge, confirming each retained its own assessment flow and offline configuration. | Unit Testing | High | Unplanned | 🟢 Completed | 30-10-2026 | Unit testing completed. |
-| 01-11-2026 | **Direct VAAD Integration — Version 2 (TTS Signal Transfer)**<br>Transferred the new text-to-speech (TTS) signals to Direct VAAD, delivering the second, enhanced version of the application. | Development | High | Unplanned | 🟢 Completed | 01-11-2026 | Deployed as Debian package v5.0.3. Field testing is tracked under Pending. |
+| 01-11-2026 | **Direct VAAD Integration — Version 2 (TTS Signal Transfer)**<br>Transferred the new text-to-speech (TTS) signals to Direct VAAD, delivering the second, enhanced version of the application. | Development | High | Unplanned | 🟢 Completed | 01-11-2026 | Deployed as Debian package v5.0.3. Field testing completed between 24-11-2026 and 04-12-2026. |
 | 01-11-2026 | **Unit Testing — Direct VAAD Integration Version 2 (TTS Signal Transfer)**<br>Validated the new TTS signal transfer to Direct VAAD. | Unit Testing | High | Unplanned | 🟢 Completed | 01-11-2026 | Unit testing completed. |
 | 01-11-2026 | **Direct VAAD — Debian Package v5.0.3 Deployment**<br>Deployed Debian package v5.0.3 containing Direct VAAD Version 2. | Release & Deployment | High | Unplanned | 🟢 Completed | 01-11-2026 | Debian package v5.0.3 deployed. |
 | 01-11-2026 | **Unit Testing — Direct VAAD Debian Package v5.0.3 Deployment**<br>Validated the deployed v5.0.3 package. | Unit Testing | High | Unplanned | 🟢 Completed | 01-11-2026 | Unit testing completed. |
@@ -161,8 +172,25 @@ The next items to pick up, in priority order.
 | 03-11-2026 | **Unit Testing — Yashoda Kiosks Application Updater Configuration**<br>Validated the updater configuration on the Yashoda kiosks. | Unit Testing | High | Unplanned | 🟢 Completed | 03-11-2026 | Unit testing completed. |
 | 03-11-2026 | **O-Health Website — Analytics Integration and Deployment (Google Analytics 4 and Microsoft Clarity)**<br>Integrated Google Analytics 4 (GA4) and Microsoft Clarity on o-health.in and deployed them to the live site, providing insights into:<br>• Visitor volume.<br>• Visitor location (country and city).<br>• Traffic sources.<br>• On-site user behavior.<br>Both tools load only after the visitor provides cookie consent, and the Privacy Policy was updated accordingly. | Development | High | Unplanned | 🟢 Completed | 03-11-2026 | Consent-based analytics are live on o-health.in. |
 | 03-11-2026 | **Unit Testing — Website Analytics Integration and Deployment (GA4 and Microsoft Clarity)**<br>Validated the GA4 and Microsoft Clarity integration, including consent-based loading, and verified tracking on the live site post-deployment. | Unit Testing | High | Unplanned | 🟢 Completed | 03-11-2026 | GA4 Realtime is recording visits. |
-
-
-## Siddanth
-
-[View Siddanth's Task Tracker](https://github.com/dp-pramod/TASK_LIST2#readme)
+| 04-11-2026 | **MySQL — Audit Logging Configuration and Deployment**<br>Configured and deployed MySQL audit logging, and kept the configuration under observation before promoting it to production. | Infrastructure | High | Unplanned | 🟢 Completed | 04-11-2026 | Observation completed. Production rollout completed on 09-11-2026. |
+| 05-11-2026 | **Web Application — Functional Parity with Tauri**<br>Synchronized functionality and defect fixes delivered in the Tauri application that were missing from the web application. | Development | High | Unplanned | 🟢 Completed | 05-11-2026 | The web application is now aligned with the Tauri application. |
+| 05-11-2026 | **Unit Testing — Web Application Functional Parity with Tauri**<br>Validated the synchronized functionality and defect fixes on the web application. | Unit Testing | High | Unplanned | 🟢 Completed | 05-11-2026 | Unit testing completed. |
+| 05-11-2026 | **DEB (Tauri) — Code Optimization**<br>Optimized selected application logic in the Tauri application. | Development | Medium | Unplanned | 🟢 Completed | 05-11-2026 | Code optimization completed. |
+| 05-11-2026 | **Unit Testing — DEB (Tauri) Code Optimization**<br>Performed regression testing following the logic optimization. | Unit Testing | Medium | Unplanned | 🟢 Completed | 05-11-2026 | Unit testing completed. |
+| 06-11-2026 | **DPDP Certification — Evidence Submission (Part 2)**<br>Uploaded the required compliance evidence and addressed each certification requirement, including minor adjustments. | Documentation & Compliance | High | Planned | 🟢 Completed | 06-11-2026 | Prepared additional DPDPA compliance documents, uploaded the supporting evidence to SCRUT and submitted it for review. Awaiting the next set of sample artefacts from SCRUT. |
+| 09-11-2026 | **Defence Offline DGX — Direct VAAD Integration (UI and MS)**<br>Integrated Direct VAAD into both the UI and the microservices (MS) on the Defence offline DGX environment. | Development | High | Unplanned | 🟢 Completed | 09-11-2026 | Deployed to the Defence offline DGX on 09-11-2026. |
+| 09-11-2026 | **Unit Testing — Defence Offline DGX Direct VAAD Integration (UI and MS)**<br>Validated the Direct VAAD integration across the UI and microservices on the Defence offline DGX. | Unit Testing | High | Unplanned | 🟢 Completed | 09-11-2026 | Unit testing completed. |
+| 09-11-2026 | **Defence Offline DGX — Direct VAAD Deployment**<br>Deployed the Direct VAAD application to the Defence offline DGX environment. | Release & Deployment | High | Unplanned | 🟢 Completed | 09-11-2026 | Direct VAAD is live on the Defence offline DGX. |
+| 09-11-2026 | **Unit Testing — Defence Offline DGX Direct VAAD Deployment**<br>Validated the Direct VAAD deployment on the Defence offline DGX. | Unit Testing | High | Unplanned | 🟢 Completed | 09-11-2026 | Unit testing completed. |
+| 09-11-2026 | **MySQL — Audit Logging Production Rollout**<br>Applied the validated MySQL audit logging configuration and settings to the production environment. | Infrastructure | High | Unplanned | 🟢 Completed | 09-11-2026 | Audit logging is live in production, following the observation period that began on 04-11-2026. |
+| 10-11-2026 | **MySQL — Audit Logging Enhancement (Binary Log Conversion)**<br>Converted the MySQL binary logs into a readable format and shared the logs folder covering the last 30 days. | Infrastructure | High | Unplanned | 🟢 Completed | 10-11-2026 | Enhancement to the MySQL audit logging rolled out on 09-11-2026. |
+| 11-11-2026 | **Application — Defect Fixes**<br>Resolved the following defects:<br>• Multiple application instances opening simultaneously.<br>• Incorrect mouse navigation when using the Back button from the Patient ID page to the OTP page.<br>• Pinch gestures zooming the application in or out.<br>• Scrolling issue on the Admin Report page. | Defect Resolution | High | Unplanned | 🟢 Completed | 11-11-2026 | All four defects resolved. |
+| 12-11-2026 | **Speaker Volume Auto-Reduction — Root Cause Analysis**<br>Investigated the speaker volume decreasing automatically and evaluated alternative methods to resolve it. | Defect Resolution | High | Unplanned | 🟢 Completed | 12-11-2026 | Root cause identified as a low-voltage power supply. |
+| 12-11-2026 | **Assessment Page — Audio Volume Controls**<br>Added audio volume controls under the Settings icon on the Assessment page. | Development | High | Unplanned | 🟢 Completed | 12-11-2026 | Users can now adjust the audio volume during an assessment. |
+| 12-11-2026 | **Unit Testing — Assessment Page Audio Volume Controls**<br>Validated the audio volume controls under the Settings icon on the Assessment page. | Unit Testing | High | Unplanned | 🟢 Completed | 12-11-2026 | Unit testing completed. |
+| 12-11-2026 | **Direct VAAD — TTS On/Off Signal for Welcome Note**<br>Added the text-to-speech (TTS) on/off signal to Direct VAAD for the welcome note. | Development | High | Unplanned | 🟢 Completed | 12-11-2026 | TTS signal is now sent for the welcome note. |
+| 12-11-2026 | **Unit Testing — Direct VAAD TTS On/Off Signal for Welcome Note**<br>Validated the TTS on/off signal for the welcome note on Direct VAAD. | Unit Testing | High | Unplanned | 🟢 Completed | 12-11-2026 | Unit testing completed. |
+| 12-11-2026 | **O-Health Website — Coverage Section and Deployment**<br>Added a new Coverage section to the website and deployed it to the live site. | Development | High | Unplanned | 🟢 Completed | 12-11-2026 | Coverage section is live on the website. |
+| 12-11-2026 | **Unit Testing — O-Health Website Coverage Section and Deployment**<br>Validated the new Coverage section and verified the live site post-deployment. | Unit Testing | High | Unplanned | 🟢 Completed | 12-11-2026 | Unit testing completed. |
+| 12-11-2026 | **Debian Package — v5.0.5 Release and Deployment**<br>Released and deployed version 5.0.5. | Release & Deployment | High | Unplanned | 🟢 Completed | 12-11-2026 | v5.0.5 released and deployed. |
+| 12-11-2026 | **Unit Testing — Debian Package v5.0.5 Release and Deployment**<br>Validated the v5.0.5 release build post-deployment. | Unit Testing | High | Unplanned | 🟢 Completed | 12-11-2026 | Unit testing completed. |
