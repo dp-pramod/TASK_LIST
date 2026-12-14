@@ -6,7 +6,12 @@
 
 | Completed Date | Task Description | Activity Type | Priority | Delivery Type | Status | Target Date | Remarks / Blockers |
 |----------------|------------------|---------------|----------|---------------|--------|-------------|--------------------|
-| — | No tasks completed in this period. | — | — | — | — | — | Sick leave on 09-12-2026 (half day), 10-12-2026 and 11-12-2026 (full day). |
+| 05-12-2026 – 14-12-2026 | **DPDP Certification — Gap Analysis and Audit Review Results**<br>Complete the gap analysis and address the results of the internal and external audit reviews. | Documentation & Compliance | High | Planned | 🟢 Completed | — | Taken over by Sharath Hegde. |
+| 05-12-2026 – 14-12-2026 | **Yashoda — Data Duplication Fix (New UI Change)**<br>Resolved the data duplication defect in Yashoda introduced by the new UI change, and deployed the fix. | Defect Resolution | High | Unplanned | 🟢 Completed | — | Fix deployed and confirmed as working by Arjun. |
+| 05-12-2026 – 14-12-2026 | **Yashoda Integration — Final Testing**<br>Conducted final testing of the Yashoda integration. | Testing | High | Planned | 🟢 Completed | — | Final testing completed. |
+| 05-12-2026 – 14-12-2026 | **Audio Streaming ASR — Kiosk Testing**<br>Validated the audio streaming ASR build deployed on the kiosk. | Testing | High | Unplanned | 🟢 Completed | — | Final testing completed. |
+| 09-12-2026 | **Park Group Integration — Integration Document Shared**<br>Prepared and shared the integration document for the Park Group integration. | Documentation & Compliance | High | Unplanned | 🟢 Completed | 09-12-2026 | Awaiting response from Shivam (HMIS) on the API and other integration details. |
+| 12-12-2026 | **Repeat Patients — Hospital-Wise Data Extraction**<br>Extracted the hospital-wise list of real patients with repeat visits and shared it. | Infrastructure | High | Unplanned | 🟢 Completed | 12-12-2026 | Hospital-wise repeat patient list extracted and shared. |
 
 ---
 
@@ -29,7 +34,7 @@
 
 | Target Date | Task Description | Activity Type | Priority | Delivery Type | Status | Remarks / Blockers |
 |-------------|------------------|---------------|----------|---------------|--------|--------------------|
-| — | No tasks currently in progress. | — | — | — | — | — |
+| — | **Park Group Integration**<br>• Onboard Park Group as a new tenant and configure user access.<br>• Configure the Park Group logo.<br>• Implement a new workflow for capturing patient EHR data. | Development | High | Unplanned | 🔵 In Progress | Integration document shared on 09-12-2026.<br>**Blocker:** Awaiting response from Shivam (HMIS) on the API and other integration details. |
 
 ---
 
@@ -52,15 +57,13 @@ The next items to pick up, in priority order.
 
 | Target Date | Task Description | Activity Type | Priority | Delivery Type | Status | Remarks / Blockers |
 |-------------|------------------|---------------|----------|---------------|--------|--------------------|
-| — | **Yashoda Integration — Final Testing**<br>Conduct final testing upon completion of the integration. | Testing | High | Planned | ⏳ Pending | Dependent on integration completion by Akhil. All deliverables on our side have been completed. |
-| — | **Audio Streaming ASR — Kiosk Testing**<br>Validate the audio streaming ASR build deployed on the kiosk. | Testing | High | Unplanned | ⏳ Pending | Developed, unit-tested and deployed to the kiosk between 24-11-2026 and 04-12-2026. Awaiting kiosk testing results. |
+| — | No tasks currently awaiting testing or dependency. | — | — | — | — | — |
 
 #### On Hold
 
 | Target Date | Task Description | Activity Type | Priority | Delivery Type | Status | Remarks / Blockers |
 |-------------|------------------|---------------|----------|---------------|--------|--------------------|
 | — | **O-Health Internal Dashboard**<br>Develop an internal dashboard to monitor system health and operational activity, including issue tracking, task assignments, priorities and status updates. | Development | High | Planned | 🟠 On Hold | Paused for higher-priority work; to resume once that work is complete. |
-| — | **DPDP Certification — Gap Analysis and Audit Review Results**<br>Complete the gap analysis and address the results of the internal and external audit reviews. | Documentation & Compliance | High | Planned | 🟠 On Hold | Awaiting review from SCRUT. |
 | — | **Codebase Containerization (Docker)**<br>Containerize all application components and dependencies to enable one-click deployment and scalability across environments. | Infrastructure | High | Planned | 🟠 On Hold | Paused for higher-priority work; to resume once that work is complete. |
 
 #### Yet to Start
@@ -80,7 +83,7 @@ The next items to pick up, in priority order.
 
 | Completed Date | Task Description | Activity Type | Priority | Delivery Type | Status | Target Date | Remarks / Blockers |
 |----------------|------------------|---------------|----------|---------------|--------|-------------|--------------------|
-| 05-10-2026 | **Yashoda Integration — Follow-up and Support**<br>Followed up on the Yashoda integration and coordinated all pending activities, providing the documentation and support required to resolve open issues. | Coordination | High | Planned | 🟢 Completed | 05-10-2026 | All deliverables on our side, including documentation, are complete. Final testing is tracked under Pending. |
+| 05-10-2026 | **Yashoda Integration — Follow-up and Support**<br>Followed up on the Yashoda integration and coordinated all pending activities, providing the documentation and support required to resolve open issues. | Coordination | High | Planned | 🟢 Completed | 05-10-2026 | All deliverables on our side, including documentation, are complete. Final testing completed between 05-12-2026 and 14-12-2026. |
 | 07-10-2026 | **DGX Development — Synchronization with the Production Replica**<br>Aligned the DGX development environment with the production replica, including Kafka and all supporting services, and verified configurations, dependencies and connectivity. | Infrastructure | High | Planned | 🟢 Completed | 07-10-2026 | QA environment setup also completed. |
 | 10-10-2026 | **Assessment Flow — Instant Question Load After Microphone Stops**<br>Redesigned the workflow to load the next question 0.5 seconds after the microphone stops, with processing moved to the background. | Development | High | Unplanned | 🟢 Completed | 10-10-2026 | Deployed to DGX and production. |
 | 10-10-2026 | **Unit Testing — Instant Question Load After Microphone Stops**<br>Validated the 0.5-second question load and background processing on DGX and production. | Unit Testing | High | Unplanned | 🟢 Completed | 10-10-2026 | Validated on DGX and production. |
@@ -187,7 +190,7 @@ The next items to pick up, in priority order.
 | 24-11-2026 – 04-12-2026 | **Unit Testing — VAAD Kiosk Welcome Message Enhancement**<br>Validated the enhanced welcome message on the VAAD kiosk. | Unit Testing | High | Unplanned | 🟢 Completed | — | Unit testing completed. |
 | 24-11-2026 – 04-12-2026 | **Audio Streaming ASR — UI and MS Changes with Tauri Integration**<br>• Implemented audio streaming automatic speech recognition (ASR) changes across the UI and microservices (MS).<br>• Conducted a trial run on the web application.<br>• Integrated the changes into the Tauri application. | Development | High | Unplanned | 🟢 Completed | — | Trial run on the web application completed; integrated into Tauri. |
 | 24-11-2026 – 04-12-2026 | **Unit Testing — Audio Streaming ASR UI and MS Changes with Tauri Integration**<br>Validated the audio streaming ASR changes across the UI, microservices and Tauri application. | Unit Testing | High | Unplanned | 🟢 Completed | — | Unit testing completed. |
-| 24-11-2026 – 04-12-2026 | **Audio Streaming ASR — Kiosk Deployment for Testing**<br>Deployed the audio streaming ASR build to the kiosk for testing. | Release & Deployment | High | Unplanned | 🟢 Completed | — | Deployed to the kiosk. Kiosk testing is tracked under Pending. |
+| 24-11-2026 – 04-12-2026 | **Audio Streaming ASR — Kiosk Deployment for Testing**<br>Deployed the audio streaming ASR build to the kiosk for testing. | Release & Deployment | High | Unplanned | 🟢 Completed | — | Deployed to the kiosk. Kiosk testing completed between 05-12-2026 and 14-12-2026. |
 | 24-11-2026 – 04-12-2026 | **Unit Testing — Audio Streaming ASR Kiosk Deployment**<br>Validated the audio streaming ASR deployment on the kiosk. | Unit Testing | High | Unplanned | 🟢 Completed | — | Unit testing completed. |
 | 24-11-2026 – 04-12-2026 | **Audio Corpus — Synchronization (v28)**<br>Synchronized the latest audio corpus, version 28. | Release & Deployment | High | Unplanned | 🟢 Completed | — | Audio corpus v28 synchronized. |
 | 24-11-2026 – 04-12-2026 | **Unit Testing — Audio Corpus Synchronization (v28)**<br>Validated the synchronized v28 audio corpus. | Unit Testing | High | Unplanned | 🟢 Completed | — | Unit testing completed. |
