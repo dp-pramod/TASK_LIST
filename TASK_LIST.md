@@ -2,42 +2,26 @@
 
 ## Pramod
 
-### ✅ Completed — Last 10 Days (27-11-2026 to 06-12-2026)
+### ✅ Completed — Last 10 Days (05-12-2026 to 14-12-2026)
 
 | Completed Date | Task Description | Activity Type | Priority | Delivery Type | Status | Target Date | Remarks / Blockers |
 |----------------|------------------|---------------|----------|---------------|--------|-------------|--------------------|
-| 24-11-2026 – 04-12-2026 | **Direct VAAD Integration (Debian v5.0.3) — Field Testing**<br>Validated the deployed Direct VAAD application in the field. | Testing | High | Unplanned | 🟢 Completed | — | Field testing of Version 2 (Debian v5.0.3), deployed on 01-11-2026, completed. |
-| 24-11-2026 – 04-12-2026 | **Yashoda — Vitals APIs for Direct Data Push**<br>Developed vitals APIs that push patient vitals directly to Yashoda; Yashoda consumes the O-Health APIs. | Development | High | Unplanned | 🟢 Completed | — | Patient vitals are now pushed directly to Yashoda through the O-Health APIs. |
-| 24-11-2026 – 04-12-2026 | **Unit Testing — Yashoda Vitals APIs for Direct Data Push**<br>Validated the vitals push to Yashoda through the O-Health APIs. | Unit Testing | High | Unplanned | 🟢 Completed | — | Unit testing completed. |
-| 24-11-2026 – 04-12-2026 | **Yashoda — Kiosk-Based Token Redirection**<br>Implemented token redirection based on the originating kiosk across the Yashoda deployment. | Development | High | Unplanned | 🟢 Completed | — | Tokens are now redirected based on the kiosk. |
-| 24-11-2026 – 04-12-2026 | **Unit Testing — Yashoda Kiosk-Based Token Redirection**<br>Validated kiosk-based token redirection across the Yashoda kiosks. | Unit Testing | High | Unplanned | 🟢 Completed | — | Unit testing completed. |
-| 24-11-2026 – 04-12-2026 | **VAAD Kiosk — Welcome Message Enhancement**<br>Enhanced the welcome message on the VAAD kiosk. | Development | High | Unplanned | 🟢 Completed | — | Welcome message enhancement completed. |
-| 24-11-2026 – 04-12-2026 | **Unit Testing — VAAD Kiosk Welcome Message Enhancement**<br>Validated the enhanced welcome message on the VAAD kiosk. | Unit Testing | High | Unplanned | 🟢 Completed | — | Unit testing completed. |
-| 24-11-2026 – 04-12-2026 | **Audio Streaming ASR — UI and MS Changes with Tauri Integration**<br>• Implemented audio streaming automatic speech recognition (ASR) changes across the UI and microservices (MS).<br>• Conducted a trial run on the web application.<br>• Integrated the changes into the Tauri application. | Development | High | Unplanned | 🟢 Completed | — | Trial run on the web application completed; integrated into Tauri. |
-| 24-11-2026 – 04-12-2026 | **Unit Testing — Audio Streaming ASR UI and MS Changes with Tauri Integration**<br>Validated the audio streaming ASR changes across the UI, microservices and Tauri application. | Unit Testing | High | Unplanned | 🟢 Completed | — | Unit testing completed. |
-| 24-11-2026 – 04-12-2026 | **Audio Streaming ASR — Kiosk Deployment for Testing**<br>Deployed the audio streaming ASR build to the kiosk for testing. | Release & Deployment | High | Unplanned | 🟢 Completed | — | Deployed to the kiosk. Kiosk testing is tracked under Pending. |
-| 24-11-2026 – 04-12-2026 | **Unit Testing — Audio Streaming ASR Kiosk Deployment**<br>Validated the audio streaming ASR deployment on the kiosk. | Unit Testing | High | Unplanned | 🟢 Completed | — | Unit testing completed. |
-| 24-11-2026 – 04-12-2026 | **Audio Corpus — Synchronization (v28)**<br>Synchronized the latest audio corpus, version 28. | Release & Deployment | High | Unplanned | 🟢 Completed | — | Audio corpus v28 synchronized. |
-| 24-11-2026 – 04-12-2026 | **Unit Testing — Audio Corpus Synchronization (v28)**<br>Validated the synchronized v28 audio corpus. | Unit Testing | High | Unplanned | 🟢 Completed | — | Unit testing completed. |
-| 24-11-2026 – 04-12-2026 | **Radxa / RPi 5 — Debian Configuration**<br>• Resolved the duplicate on-screen keyboard issue.<br>• Configured the application desktop shortcut.<br>• Configured application autostart and launch on boot.<br>• Installed the missing required fonts. | Infrastructure | High | Unplanned | 🟢 Completed | — | Debian configuration completed on Radxa and RPi 5 devices. |
-| 24-11-2026 – 04-12-2026 | **Credentials Migration — Routine Maintenance**<br>Migrated credentials as part of regular maintenance. | Infrastructure | High | Unplanned | 🟢 Completed | — | Credentials migration completed. |
-| 24-11-2026 – 04-12-2026 | **Database — Dedicated User Creation for Access**<br>Created a dedicated database user for controlled access. | Infrastructure | High | Unplanned | 🟢 Completed | — | Dedicated database user created. |
-| 24-11-2026 – 04-12-2026 | **Radxa / RPi 5 — Vitals Audio Not Playing (Local Socket Implementation)**<br>Resolved vitals audio not playing, caused by the local socket implementation. | Defect Resolution | High | Unplanned | 🟢 Completed | — | Vitals audio playback restored. |
-| 24-11-2026 – 04-12-2026 | **Defect Investigation — Buffer Flow and Augustum Data Display**<br>• Investigated defects related to the buffer flow.<br>• Investigated data not displaying in Augustum. | Defect Resolution | High | Unplanned | 🟢 Completed | — | Investigation completed. |
-| 24-11-2026 – 04-12-2026 | **DPDP Certification — Additional Evidence Documentation**<br>Prepared DPDPA compliance documentation for additional evidence items. | Documentation & Compliance | High | Planned | 🟢 Completed | — | Additional evidence documentation completed. |
-| 24-11-2026 – 04-12-2026 | **EHR Integration — Documentation with Sample FHIR Payload**<br>Prepared and shared the EHR integration documentation, including a sample FHIR payload. | Documentation & Compliance | High | Unplanned | 🟢 Completed | — | Documentation and sample FHIR payload shared. |
+| — | No tasks completed in this period. | — | — | — | — | — | Sick leave on 09-12-2026 (half day), 10-12-2026 and 11-12-2026 (full day). |
 
 ---
 
-### 📅 Holidays
+### 📅 Holidays and Leave
 
 | Date | Day | Type | Remarks |
 |------|-----|------|---------|
-| 17-11-2026 | Tuesday | Holiday | — |
-| 18-11-2026 | Wednesday | Holiday | — |
-| 19-11-2026 | Thursday | Holiday | — |
-| 20-11-2026 | Friday | Holiday | — |
-| 23-11-2026 | Monday | Holiday | — |
+| 17-11-2026 | Tuesday | Holiday | Marriage. |
+| 18-11-2026 | Wednesday | Holiday | Marriage. |
+| 19-11-2026 | Thursday | Holiday | Marriage. |
+| 20-11-2026 | Friday | Holiday | Marriage. |
+| 23-11-2026 | Monday | Holiday | Marriage. |
+| 09-12-2026 | Wednesday | Sick Leave | Half day. |
+| 10-12-2026 | Thursday | Sick Leave | Full day. |
+| 11-12-2026 | Friday | Sick Leave | Full day. |
 
 ---
 
@@ -92,7 +76,7 @@ The next items to pick up, in priority order.
 
 ---
 
-### 🗂️ Completed — Earlier (before 27-11-2026)
+### 🗂️ Completed — Earlier (before 05-12-2026)
 
 | Completed Date | Task Description | Activity Type | Priority | Delivery Type | Status | Target Date | Remarks / Blockers |
 |----------------|------------------|---------------|----------|---------------|--------|-------------|--------------------|
@@ -194,3 +178,23 @@ The next items to pick up, in priority order.
 | 12-11-2026 | **Unit Testing — O-Health Website Coverage Section and Deployment**<br>Validated the new Coverage section and verified the live site post-deployment. | Unit Testing | High | Unplanned | 🟢 Completed | 12-11-2026 | Unit testing completed. |
 | 12-11-2026 | **Debian Package — v5.0.5 Release and Deployment**<br>Released and deployed version 5.0.5. | Release & Deployment | High | Unplanned | 🟢 Completed | 12-11-2026 | v5.0.5 released and deployed. |
 | 12-11-2026 | **Unit Testing — Debian Package v5.0.5 Release and Deployment**<br>Validated the v5.0.5 release build post-deployment. | Unit Testing | High | Unplanned | 🟢 Completed | 12-11-2026 | Unit testing completed. |
+| 24-11-2026 – 04-12-2026 | **Direct VAAD Integration (Debian v5.0.3) — Field Testing**<br>Validated the deployed Direct VAAD application in the field. | Testing | High | Unplanned | 🟢 Completed | — | Field testing of Version 2 (Debian v5.0.3), deployed on 01-11-2026, completed. |
+| 24-11-2026 – 04-12-2026 | **Yashoda — Vitals APIs for Direct Data Push**<br>Developed vitals APIs that push patient vitals directly to Yashoda; Yashoda consumes the O-Health APIs. | Development | High | Unplanned | 🟢 Completed | — | Patient vitals are now pushed directly to Yashoda through the O-Health APIs. |
+| 24-11-2026 – 04-12-2026 | **Unit Testing — Yashoda Vitals APIs for Direct Data Push**<br>Validated the vitals push to Yashoda through the O-Health APIs. | Unit Testing | High | Unplanned | 🟢 Completed | — | Unit testing completed. |
+| 24-11-2026 – 04-12-2026 | **Yashoda — Kiosk-Based Token Redirection**<br>Implemented token redirection based on the originating kiosk across the Yashoda deployment. | Development | High | Unplanned | 🟢 Completed | — | Tokens are now redirected based on the kiosk. |
+| 24-11-2026 – 04-12-2026 | **Unit Testing — Yashoda Kiosk-Based Token Redirection**<br>Validated kiosk-based token redirection across the Yashoda kiosks. | Unit Testing | High | Unplanned | 🟢 Completed | — | Unit testing completed. |
+| 24-11-2026 – 04-12-2026 | **VAAD Kiosk — Welcome Message Enhancement**<br>Enhanced the welcome message on the VAAD kiosk. | Development | High | Unplanned | 🟢 Completed | — | Welcome message enhancement completed. |
+| 24-11-2026 – 04-12-2026 | **Unit Testing — VAAD Kiosk Welcome Message Enhancement**<br>Validated the enhanced welcome message on the VAAD kiosk. | Unit Testing | High | Unplanned | 🟢 Completed | — | Unit testing completed. |
+| 24-11-2026 – 04-12-2026 | **Audio Streaming ASR — UI and MS Changes with Tauri Integration**<br>• Implemented audio streaming automatic speech recognition (ASR) changes across the UI and microservices (MS).<br>• Conducted a trial run on the web application.<br>• Integrated the changes into the Tauri application. | Development | High | Unplanned | 🟢 Completed | — | Trial run on the web application completed; integrated into Tauri. |
+| 24-11-2026 – 04-12-2026 | **Unit Testing — Audio Streaming ASR UI and MS Changes with Tauri Integration**<br>Validated the audio streaming ASR changes across the UI, microservices and Tauri application. | Unit Testing | High | Unplanned | 🟢 Completed | — | Unit testing completed. |
+| 24-11-2026 – 04-12-2026 | **Audio Streaming ASR — Kiosk Deployment for Testing**<br>Deployed the audio streaming ASR build to the kiosk for testing. | Release & Deployment | High | Unplanned | 🟢 Completed | — | Deployed to the kiosk. Kiosk testing is tracked under Pending. |
+| 24-11-2026 – 04-12-2026 | **Unit Testing — Audio Streaming ASR Kiosk Deployment**<br>Validated the audio streaming ASR deployment on the kiosk. | Unit Testing | High | Unplanned | 🟢 Completed | — | Unit testing completed. |
+| 24-11-2026 – 04-12-2026 | **Audio Corpus — Synchronization (v28)**<br>Synchronized the latest audio corpus, version 28. | Release & Deployment | High | Unplanned | 🟢 Completed | — | Audio corpus v28 synchronized. |
+| 24-11-2026 – 04-12-2026 | **Unit Testing — Audio Corpus Synchronization (v28)**<br>Validated the synchronized v28 audio corpus. | Unit Testing | High | Unplanned | 🟢 Completed | — | Unit testing completed. |
+| 24-11-2026 – 04-12-2026 | **Radxa / RPi 5 — Debian Configuration**<br>• Resolved the duplicate on-screen keyboard issue.<br>• Configured the application desktop shortcut.<br>• Configured application autostart and launch on boot.<br>• Installed the missing required fonts. | Infrastructure | High | Unplanned | 🟢 Completed | — | Debian configuration completed on Radxa and RPi 5 devices. |
+| 24-11-2026 – 04-12-2026 | **Credentials Migration — Routine Maintenance**<br>Migrated credentials as part of regular maintenance. | Infrastructure | High | Unplanned | 🟢 Completed | — | Credentials migration completed. |
+| 24-11-2026 – 04-12-2026 | **Database — Dedicated User Creation for Access**<br>Created a dedicated database user for controlled access. | Infrastructure | High | Unplanned | 🟢 Completed | — | Dedicated database user created. |
+| 24-11-2026 – 04-12-2026 | **Radxa / RPi 5 — Vitals Audio Not Playing (Local Socket Implementation)**<br>Resolved vitals audio not playing, caused by the local socket implementation. | Defect Resolution | High | Unplanned | 🟢 Completed | — | Vitals audio playback restored. |
+| 24-11-2026 – 04-12-2026 | **Defect Investigation — Buffer Flow and Augustum Data Display**<br>• Investigated defects related to the buffer flow.<br>• Investigated data not displaying in Augustum. | Defect Resolution | High | Unplanned | 🟢 Completed | — | Investigation completed. |
+| 24-11-2026 – 04-12-2026 | **DPDP Certification — Additional Evidence Documentation**<br>Prepared DPDPA compliance documentation for additional evidence items. | Documentation & Compliance | High | Planned | 🟢 Completed | — | Additional evidence documentation completed. |
+| 24-11-2026 – 04-12-2026 | **EHR Integration — Documentation with Sample FHIR Payload**<br>Prepared and shared the EHR integration documentation, including a sample FHIR payload. | Documentation & Compliance | High | Unplanned | 🟢 Completed | — | Documentation and sample FHIR payload shared. |
