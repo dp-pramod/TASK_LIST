@@ -2,7 +2,7 @@
 
 ## Pramod
 
-### ✅ Completed — Last 10 Days (05-12-2026 to 14-12-2026)
+### ✅ Completed — Last 10 Days (06-12-2026 to 15-12-2026)
 
 | Completed Date | Task Description | Activity Type | Priority | Delivery Type | Status | Target Date | Remarks / Blockers |
 |----------------|------------------|---------------|----------|---------------|--------|-------------|--------------------|
@@ -23,6 +23,11 @@
 | 14-12-2026 | **Assessment — Last-but-One Response Not Considered (RCA)**<br>Investigated why the last-but-one response was not considered in the assessment, and identified the root cause. | Defect Resolution | High | Unplanned | 🟢 Completed | 14-12-2026 | Root cause identified. Fix approach discussed with Shashank. |
 | 14-12-2026 | **Application — Auto-Launch on Boot**<br>Integrated auto-launch into the application so it starts on boot, replacing the script-based approach. | Development | High | Unplanned | 🟢 Completed | 14-12-2026 | The application now starts on boot without a separate script. |
 | 14-12-2026 | **Unit Testing — Application Auto-Launch on Boot**<br>Validated that the application starts automatically on boot. | Unit Testing | High | Unplanned | 🟢 Completed | 14-12-2026 | Unit testing completed. |
+| 15-12-2026 | **Device Limit — Increased to 20 with Updated Layout**<br>Increased the device limit to 20 in the UI and updated the layout to support it. | Development | High | Unplanned | 🟢 Completed | 15-12-2026 | Device limit increased to 20 in the UI. |
+| 15-12-2026 | **Unit Testing — Device Limit Increased to 20 with Updated Layout**<br>Validated the new device limit and the updated layout in the UI. | Unit Testing | High | Unplanned | 🟢 Completed | 15-12-2026 | Unit testing completed. |
+| 15-12-2026 | **Offline TTS — Question Corpus Synchronization v29 (Unit Testing and Release)**<br>• Synchronized the latest question corpus for Offline TTS.<br>• Released corpus version 29.<br>• Validated the v29 question corpus. | Unit Testing / Release & Deployment | High | Unplanned | 🟢 Completed | 15-12-2026 | Question corpus v29 unit tested and released. |
+| 15-12-2026 | **RPi 25 — Vitals Fetching Issue (Socket Precedence Fix)**<br>Fixed the socket precedence issue. The main socket now fetches vitals on its own, without relying on the local socket, which was not running. | Defect Resolution | High | Unplanned | 🟢 Completed | 15-12-2026 | Vitals fetching restored on RPi 25 (confirmed by Arjun). |
+| 15-12-2026 | **Debian Packages — v5.5.0 and v5.6.0 (Unit Testing and Release)**<br>• Released Debian packages v5.5.0 (`o-health_5.5.0_arm64.deb`) and v5.6.0 (`o-health_5.6.0_arm64.deb`).<br>• Validated both release builds. | Unit Testing / Release & Deployment | High | Unplanned | 🟢 Completed | 15-12-2026 | — |
 
 ---
 
@@ -45,6 +50,7 @@
 
 | Target Date | Task Description | Activity Type | Priority | Delivery Type | Status | Remarks / Blockers |
 |-------------|------------------|---------------|----------|---------------|--------|--------------------|
+| — | **CI/CD Pipeline Implementation**<br>Implement a CI/CD pipeline so that all repositories are deployed automatically through the pipeline, without manual intervention. | Infrastructure | Very High | — | 🔵 In Progress | Previous target date: 05-12-2026. Approximately 15–20% complete; could not be completed by the previous target date because other development work took priority.<br>**Remaining scope:**<br>• Synchronize code across all repositories simultaneously.<br>• Update all repositories to deploy via the pipeline without manual intervention.<br>• Streamline the deployment ticket process.<br>**Latest status (15-12-2026):**<br>• In progress: Web application CI/CD pipeline setup.<br>• Pending: Tauri desktop application Debian deployment.<br>• Pending: Mobile application CI/CD setup.<br>• Pending: Backend application CI/CD setup and deployment. |
 | — | **Park Group Integration**<br>• Configure user access for the Park Group of Hospitals tenant.<br>• Configure the Park Group logo.<br>• Implement a new workflow for capturing patient EHR data. | Development | High | Unplanned | 🔵 In Progress | Integration document shared on 09-12-2026. New tenant for Park Group of Hospitals added on 14-12-2026.<br>**Blocker:** Awaiting response from Shivam (HMIS) on the API and other integration details. |
 
 ---
@@ -55,10 +61,9 @@ The next items to pick up, in priority order.
 
 | Sequence | Target Date | Task Description | Activity Type | Priority | Delivery Type | Status | Remarks / Blockers |
 |----------|-------------|------------------|---------------|----------|---------------|--------|--------------------|
-| 1 | — | **CI/CD Pipeline Implementation**<br>Implement a CI/CD pipeline so that all repositories are deployed automatically through the pipeline, without manual intervention. | Infrastructure | Very High | — | 🟠 On Hold | Previous target date: 05-12-2026. Approximately 15–20% complete; could not be completed by the previous target date because other development work took priority.<br>**Remaining scope:**<br>• Synchronize code across all repositories simultaneously.<br>• Update all repositories to deploy via the pipeline without manual intervention.<br>• Streamline the deployment ticket process. |
-| 2 | — | **End-to-End Application Logging — Web and Mobile**<br>Implement end-to-end application logging across the web and mobile applications, covering user actions, system events and errors, with easy log access for debugging and traceability, including testing. | Development | Very High | — | ⚪ Yet to Start | Previous target date: 18-11-2026. |
-| 3 | — | **ABDM — Milestone 2 (M2) and Milestone 3 (M3)**<br>Deliver the ABDM Milestone 2 and Milestone 3 requirements. | Development | Very High | — | ⚪ Yet to Start | **Blocker:** The current flow does not capture consultation data, so records cannot be pushed to ABDM and tagged. |
-| 4 | — | **Personal Health Record (PHR) — Standalone Application Development**<br>Develop a separate, standalone PHR application. | Development | Very High | — | ⚪ Yet to Start | — |
+| 1 | — | **End-to-End Application Logging — Web and Mobile**<br>Implement end-to-end application logging across the web and mobile applications, covering user actions, system events and errors, with easy log access for debugging and traceability, including testing. | Development | Very High | — | ⚪ Yet to Start | — |
+| 2 | — | **ABDM — Milestone 2 (M2) and Milestone 3 (M3)**<br>Deliver the ABDM Milestone 2 and Milestone 3 requirements. | Development | Very High | — | ⚪ Yet to Start | **Blocker:** The current flow does not capture consultation data, so records cannot be pushed to ABDM and tagged. |
+| 3 | — | **Personal Health Record (PHR) — Standalone Application Development**<br>Develop a separate, standalone PHR application. | Development | Very High | — | ⚪ Yet to Start | — |
 
 ---
 
@@ -74,7 +79,7 @@ The next items to pick up, in priority order.
 
 | Target Date | Task Description | Activity Type | Priority | Delivery Type | Status | Remarks / Blockers |
 |-------------|------------------|---------------|----------|---------------|--------|--------------------|
-| — | **O-Health Internal Dashboard**<br>Develop an internal dashboard to monitor system health and operational activity, including issue tracking, task assignments, priorities and status updates. | Development | High | Planned | 🟠 On Hold | Paused for higher-priority work; to resume once that work is complete. |
+| — | **O-Health Internal Dashboard**<br>Develop an internal dashboard to monitor system health and operational activity, including issue tracking, task assignments, priorities and status updates. | Development | High | Planned | 🟠 On Hold | Approximately 75–80% of the development work is completed. Paused for higher-priority work; to resume once that work is complete. |
 | — | **Codebase Containerization (Docker)**<br>Containerize all application components and dependencies to enable one-click deployment and scalability across environments. | Infrastructure | High | Planned | 🟠 On Hold | Paused for higher-priority work; to resume once that work is complete. |
 
 #### Yet to Start
@@ -90,7 +95,7 @@ The next items to pick up, in priority order.
 
 ---
 
-### 🗂️ Completed — Earlier (before 05-12-2026)
+### 🗂️ Completed — Earlier (before 06-12-2026)
 
 | Completed Date | Task Description | Activity Type | Priority | Delivery Type | Status | Target Date | Remarks / Blockers |
 |----------------|------------------|---------------|----------|---------------|--------|-------------|--------------------|
