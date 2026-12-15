@@ -28,6 +28,8 @@
 | 15-12-2026 | **Offline TTS — Question Corpus Synchronization v29 (Unit Testing and Release)**<br>• Synchronized the latest question corpus for Offline TTS.<br>• Released corpus version 29.<br>• Validated the v29 question corpus. | Unit Testing / Release & Deployment | High | Unplanned | 🟢 Completed | 15-12-2026 | Question corpus v29 unit tested and released. |
 | 15-12-2026 | **RPi 25 — Vitals Fetching Issue (Socket Precedence Fix)**<br>Fixed the socket precedence issue. The main socket now fetches vitals on its own, without relying on the local socket, which was not running. | Defect Resolution | High | Unplanned | 🟢 Completed | 15-12-2026 | Vitals fetching restored on RPi 25 (confirmed by Arjun). |
 | 15-12-2026 | **Debian Packages — v5.5.0 and v5.6.0 (Unit Testing and Release)**<br>• Released Debian packages v5.5.0 (`o-health_5.5.0_arm64.deb`) and v5.6.0 (`o-health_5.6.0_arm64.deb`).<br>• Validated both release builds. | Unit Testing / Release & Deployment | High | Unplanned | 🟢 Completed | 15-12-2026 | — |
+| 15-12-2026 | **SMS Service — Regular Maintenance and Common SMS Content Registration**<br>• Completed the regular SMS service maintenance.<br>• Registered the new common SMS content. | Infrastructure | High | Unplanned | 🟢 Completed | 15-12-2026 | SMS service maintenance and new common SMS content registration completed. |
+| 15-12-2026 | **Logging — Log File Locking Issue Under High Concurrency**<br>Fixed the log file locking issue that occurred under a high number of concurrent requests and caused some data not to be logged. | Defect Resolution | High | Unplanned | 🟢 Completed | 15-12-2026 | Development fix completed.<br>**Deployment:** Pending until the server is available. Deployment will be scheduled once the server is free, as it may impact the existing setup.<br>Post-deployment verification pending. |
 
 ---
 
@@ -73,7 +75,7 @@ The next items to pick up, in priority order.
 
 | Target Date | Task Description | Activity Type | Priority | Delivery Type | Status | Remarks / Blockers |
 |-------------|------------------|---------------|----------|---------------|--------|--------------------|
-| — | No tasks currently awaiting testing or dependency. | — | — | — | — | — |
+| — | **Logging — Log File Locking Fix (Unit Testing and Deployment)**<br>• Deploy the log file locking fix to the server.<br>• Validate that all data is logged correctly under a high number of concurrent requests after deployment. | Unit Testing / Release & Deployment | High | Unplanned | ⏳ Pending | Development fix completed on 15-12-2026.<br>**Dependency:** Deployment is pending until the server is available. It will be scheduled once the server is free, as it may impact the existing setup.<br>Post-deployment verification pending. |
 
 #### On Hold
 
