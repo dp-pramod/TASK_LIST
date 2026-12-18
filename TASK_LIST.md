@@ -40,6 +40,8 @@
 | 17-12-2026 | **Unit Testing — Application O-Health Logo as Reusable Loading Icon**<br>Validated the O-Health logo loading icon. | Unit Testing | High | Unplanned | 🟢 Completed | 17-12-2026 | Unit testing completed. |
 | 17-12-2026 | **Web Application — Voice Guide Hidden (Temporary)**<br>Temporarily hid the voice guide in the web application. | Development | High | Unplanned | 🟢 Completed | 17-12-2026 | Temporary change. |
 | 17-12-2026 | **Unit Testing — Web Application Voice Guide Hidden (Temporary)**<br>Validated that the voice guide is hidden in the web application. | Unit Testing | High | Unplanned | 🟢 Completed | 17-12-2026 | Unit testing completed. |
+| 18-12-2026 | **Email Notifications — Migration from App Password to Microsoft Graph**<br>Migrated email notifications from app password-based sending to Microsoft Graph, because Microsoft will disable password-based sending (including app passwords) by default from the end of December 2026. | Development | High | Unplanned | 🟢 Completed | 18-12-2026 | Email notifications no longer depend on app passwords. Migration completed ahead of the Microsoft change. |
+| 18-12-2026 | **Unit Testing — Email Notifications Migration to Microsoft Graph**<br>Validated that email notifications are sent through Microsoft Graph. | Unit Testing | High | Unplanned | 🟢 Completed | 18-12-2026 | Unit testing completed. |
 
 ---
 
