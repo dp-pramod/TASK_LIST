@@ -2,7 +2,7 @@
 
 ## Pramod
 
-### ✅ Completed — Last 10 Days (09-12-2026 to 18-12-2026)
+### ✅ Completed — Last 10 Days (12-12-2026 to 21-12-2026)
 
 | Completed Date | Task Description | Activity Type | Priority | Delivery Type | Status | Target Date | Remarks / Blockers |
 |----------------|------------------|---------------|----------|---------------|--------|-------------|--------------------|
@@ -10,7 +10,6 @@
 | 05-12-2026 – 14-12-2026 | **Yashoda — Data Duplication Fix (New UI Change)**<br>Resolved the data duplication defect in Yashoda introduced by the new UI change, and deployed the fix. | Defect Resolution | High | Unplanned | 🟢 Completed | — | Fix deployed and confirmed as working by Arjun. |
 | 05-12-2026 – 14-12-2026 | **Yashoda Integration — Final Testing**<br>Conducted final testing of the Yashoda integration. | Testing | High | Planned | 🟢 Completed | — | Final testing completed. |
 | 05-12-2026 – 14-12-2026 | **Audio Streaming ASR — Kiosk Testing**<br>Validated the audio streaming ASR build deployed on the kiosk. | Testing | High | Unplanned | 🟢 Completed | — | Final testing completed. |
-| 09-12-2026 | **Park Group Integration — Integration Document Shared**<br>Prepared and shared the integration document for the Park Group integration. | Documentation & Compliance | High | Unplanned | 🟢 Completed | 09-12-2026 | Awaiting response from Shivam (HMIS) on the API and other integration details. |
 | 12-12-2026 | **Repeat Patients — Hospital-Wise Data Extraction**<br>Extracted the hospital-wise list of real patients with repeat visits and shared it. | Infrastructure | High | Unplanned | 🟢 Completed | 12-12-2026 | Hospital-wise repeat patient list extracted and shared. |
 | 14-12-2026 | **Application Updater — Migration to Server-Based Updates**<br>Migrated the in-house application updater to a server-based setup, because the URL change would otherwise break the update functionality. | Development | High | Unplanned | 🟢 Completed | 14-12-2026 | Updater migrated to the server-based setup. |
 | 14-12-2026 | **Application Updater — Server-Based Updater (Unit Testing and Deployment)**<br>• Validated the update flow using the server-based setup.<br>• Deployed the server-based updater. | Unit Testing / Release & Deployment | High | Unplanned | 🟢 Completed | 14-12-2026 | Unit tested and deployed. |
@@ -20,7 +19,7 @@
 | 14-12-2026 | **Unit Testing — Park Group of Hospitals New Tenant Setup**<br>Validated the new Park Group of Hospitals tenant. | Unit Testing | High | Unplanned | 🟢 Completed | 14-12-2026 | Unit testing completed. |
 | 14-12-2026 | **Debian Package — v5.4.0 (Unit Testing and Release)**<br>• Released Debian package v5.4.0 (`o-health_5.4.0_arm64.deb`) and deployed it on selected kiosks.<br>• Validated the v5.4.0 build on the kiosks where it was deployed. | Unit Testing / Release & Deployment | High | Unplanned | 🟢 Completed | 14-12-2026 | Unit tested, released and deployed on a few kiosks. |
 | 14-12-2026 | **Kiosks — Defect Fixes (RPi 25 and RPi 23)**<br>• RPi 25: the installer was corrupted; fixed with a new installation.<br>• RPi 23: the application was launching twice; fixed. | Defect Resolution | High | Unplanned | 🟢 Completed | 14-12-2026 | Both kiosk issues resolved. |
-| 14-12-2026 | **Assessment — Last-but-One Response Not Considered (RCA)**<br>Investigated why the last-but-one response was not considered in the assessment, and identified the root cause. | Defect Resolution | High | Unplanned | 🟢 Completed | 14-12-2026 | Root cause identified. Fix approach discussed with Shashank. |
+| 14-12-2026 | **Assessment — Last-but-One Response Not Considered (RCA)**<br>Investigated why the last-but-one response was not considered in the assessment, and identified the root cause. | Defect Resolution | High | Unplanned | 🟢 Completed | 14-12-2026 | Root cause identified. Fix approach discussed with Shashank. Fix delivered on 21-12-2026 as part of the buffer flow fix. |
 | 14-12-2026 | **Application — Auto-Launch on Boot**<br>Integrated auto-launch into the application so it starts on boot, replacing the script-based approach. | Development | High | Unplanned | 🟢 Completed | 14-12-2026 | The application now starts on boot without a separate script. |
 | 14-12-2026 | **Unit Testing — Application Auto-Launch on Boot**<br>Validated that the application starts automatically on boot. | Unit Testing | High | Unplanned | 🟢 Completed | 14-12-2026 | Unit testing completed. |
 | 15-12-2026 | **Device Limit — Increased to 20 with Updated Layout**<br>Increased the device limit to 20 in the UI and updated the layout to support it. | Development | High | Unplanned | 🟢 Completed | 15-12-2026 | Device limit increased to 20 in the UI. |
@@ -40,8 +39,12 @@
 | 17-12-2026 | **Unit Testing — Application O-Health Logo as Reusable Loading Icon**<br>Validated the O-Health logo loading icon. | Unit Testing | High | Unplanned | 🟢 Completed | 17-12-2026 | Unit testing completed. |
 | 17-12-2026 | **Web Application — Voice Guide Hidden (Temporary)**<br>Temporarily hid the voice guide in the web application. | Development | High | Unplanned | 🟢 Completed | 17-12-2026 | Temporary change. |
 | 17-12-2026 | **Unit Testing — Web Application Voice Guide Hidden (Temporary)**<br>Validated that the voice guide is hidden in the web application. | Unit Testing | High | Unplanned | 🟢 Completed | 17-12-2026 | Unit testing completed. |
-| 18-12-2026 | **Email Notifications — Migration from App Password to Microsoft Graph**<br>Migrated email notifications from app password-based sending to Microsoft Graph, because Microsoft will disable password-based sending (including app passwords) by default from the end of December 2026. | Development | High | Unplanned | 🟢 Completed | 18-12-2026 | Email notifications no longer depend on app passwords. Migration completed ahead of the Microsoft change. |
-| 18-12-2026 | **Unit Testing — Email Notifications Migration to Microsoft Graph**<br>Validated that email notifications are sent through Microsoft Graph. | Unit Testing | High | Unplanned | 🟢 Completed | 18-12-2026 | Unit testing completed. |
+| 18-12-2026 | **Email Notifications — Microsoft Graph Setup and Migration Logic (Preparation)**<br>• Prepared the migration logic for moving email sending from app password authentication to Microsoft Graph.<br>• Completed the full setup and configuration in Microsoft Graph.<br>• Ran a few rounds of mock email tests to confirm that the Graph setup works.<br>This work was needed because Microsoft will disable password-based sending (including app passwords) by default from the end of December 2026. | Infrastructure | High | Unplanned | 🟢 Completed | 18-12-2026 | Preparation only; no code changes were made on this date. The code migration was completed on 21-12-2026. |
+| 21-12-2026 | **Email Notifications — Complete Migration from App Password to Microsoft Graph (Mobile Application and Backend)**<br>Migrated all email-handling logic from app password authentication to the Microsoft Graph API across the mobile application and backend, using the Microsoft Graph setup completed on 18-12-2026. | Development | High | Unplanned | 🟢 Completed | 21-12-2026 | Completed on the target date. Email handling across the mobile application and backend no longer depends on app passwords, ahead of Microsoft disabling password-based sending by default at the end of December 2026. |
+| 21-12-2026 | **Unit Testing — Email Notifications Migration to Microsoft Graph (Mobile Application and Backend)**<br>Validated email handling through the Microsoft Graph API on the mobile application and backend. | Unit Testing | High | Unplanned | 🟢 Completed | 21-12-2026 | Unit testing completed. |
+| 21-12-2026 | **Buffer Flow — Second-Last Response Overridden in Final Report (Major Fix)**<br>• Fixed a major issue in the buffer flow where the second-last response was overridden by the final response during final report generation.<br>• Implemented the changes needed to keep the correct response sequence and ensure data consistency. | Defect Resolution | High | Unplanned | 🟢 Completed | 21-12-2026 | Completed on the target date. Responses are now kept in the correct sequence in the final report. Resolves the issue whose root cause was identified on 14-12-2026. |
+| 21-12-2026 | **Backend — Performance Optimization and Code Cleanup**<br>Optimized backend performance and cleaned up the code to improve efficiency, stability and maintainability. | Development | High | Unplanned | 🟢 Completed | 21-12-2026 | Completed on the target date. |
+| 21-12-2026 | **Unit Testing — Backend Performance Optimization and Code Cleanup**<br>Performed regression testing on the backend following the optimization and code cleanup. | Unit Testing | High | Unplanned | 🟢 Completed | 21-12-2026 | Unit testing completed. |
 
 ---
 
@@ -109,7 +112,7 @@ The next items to pick up, in priority order.
 
 ---
 
-### 🗂️ Completed — Earlier (before 09-12-2026)
+### 🗂️ Completed — Earlier (before 12-12-2026)
 
 | Completed Date | Task Description | Activity Type | Priority | Delivery Type | Status | Target Date | Remarks / Blockers |
 |----------------|------------------|---------------|----------|---------------|--------|-------------|--------------------|
@@ -221,3 +224,4 @@ The next items to pick up, in priority order.
 | 24-11-2026 – 04-12-2026 | **Defect Investigation — Buffer Flow and Augustum Data Display**<br>• Investigated defects related to the buffer flow.<br>• Investigated data not displaying in Augustum. | Defect Resolution | High | Unplanned | 🟢 Completed | — | Investigation completed. |
 | 24-11-2026 – 04-12-2026 | **DPDP Certification — Additional Evidence Documentation**<br>Prepared DPDPA compliance documentation for additional evidence items. | Documentation & Compliance | High | Planned | 🟢 Completed | — | Additional evidence documentation completed. |
 | 24-11-2026 – 04-12-2026 | **EHR Integration — Documentation with Sample FHIR Payload**<br>Prepared and shared the EHR integration documentation, including a sample FHIR payload. | Documentation & Compliance | High | Unplanned | 🟢 Completed | — | Documentation and sample FHIR payload shared. |
+| 09-12-2026 | **Park Group Integration — Integration Document Shared**<br>Prepared and shared the integration document for the Park Group integration. | Documentation & Compliance | High | Unplanned | 🟢 Completed | 09-12-2026 | Awaiting response from Shivam (HMIS) on the API and other integration details. |
