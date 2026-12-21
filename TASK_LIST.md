@@ -45,6 +45,7 @@
 | 21-12-2026 | **Buffer Flow — Second-Last Response Overridden in Final Report (Major Fix)**<br>• Fixed a major issue in the buffer flow where the second-last response was overridden by the final response during final report generation.<br>• Implemented the changes needed to keep the correct response sequence and ensure data consistency. | Defect Resolution | High | Unplanned | 🟢 Completed | 21-12-2026 | Completed on the target date. Responses are now kept in the correct sequence in the final report. Resolves the issue whose root cause was identified on 14-12-2026. |
 | 21-12-2026 | **Backend — Performance Optimization and Code Cleanup**<br>Optimized backend performance and cleaned up the code to improve efficiency, stability and maintainability. | Development | High | Unplanned | 🟢 Completed | 21-12-2026 | Completed on the target date. |
 | 21-12-2026 | **Unit Testing — Backend Performance Optimization and Code Cleanup**<br>Performed regression testing on the backend following the optimization and code cleanup. | Unit Testing | High | Unplanned | 🟢 Completed | 21-12-2026 | Unit testing completed. |
+| 21-12-2026 | **Vitals — Cleared Values Re-Sent by the RPi**<br>• Issue: clearing vitals only marked the database rows as cleared. The RPi was not told, so it kept the patient record open and re-sent the cleared values with the next reading.<br>• Observed on RPi 24 on 21-12-2026: an old temperature reading came back along with a new SpO2 reading, and the previous patient's BP reappeared about 20 seconds after a clear.<br>• Fix: the RPi is now notified when vitals are cleared, so it closes the patient record and does not re-send old values. | Defect Resolution | High | Unplanned | 🟢 Completed | 21-12-2026 | Development fix completed.<br>**Testing:** Pending. Tracked under Pending — Awaiting Testing or Dependency. |
 
 ---
 
@@ -91,6 +92,7 @@ The next items to pick up, in priority order.
 | Target Date | Task Description | Activity Type | Priority | Delivery Type | Status | Remarks / Blockers |
 |-------------|------------------|---------------|----------|---------------|--------|--------------------|
 | — | **Logging — Log File Locking Fix (Unit Testing and Deployment)**<br>• Deploy the log file locking fix to the server.<br>• Validate that all data is logged correctly under a high number of concurrent requests after deployment. | Unit Testing / Release & Deployment | High | Unplanned | ⏳ Pending | Development fix completed on 15-12-2026.<br>**Dependency:** Deployment is pending until the server is available. It will be scheduled once the server is free, as it may impact the existing setup.<br>Post-deployment verification pending. |
+| — | **Vitals — Cleared Values Fix (Testing)**<br>• Clear vitals on the kiosk and confirm that the RPi does not re-send the cleared values with the next reading.<br>• Confirm that the previous patient's vitals (for example, BP) do not reappear for the next patient after a clear. | Testing | High | Unplanned | ⏳ Pending | Development fix completed on 21-12-2026 (issue observed on RPi 24).<br>Testing pending. |
 
 #### On Hold
 
